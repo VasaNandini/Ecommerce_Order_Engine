@@ -161,4 +161,4 @@ python main.py
 ## 👨‍💻 Author
 
 **Vasa Nandini** 
-Hackathon 2025 — Distributed E-Commerce Order Engine Challenge
+ Distributed E-Commerce Order Engine Challenge
